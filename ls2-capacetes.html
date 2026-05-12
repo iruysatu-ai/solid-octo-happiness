@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🏍️ QUEIMA DE ESTOQUE — Capacetes LS2 | Ofertas Imperdíveis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ml-yellow: #FFF159;
+    --ml-blue: #3483FA;
+    --ml-blue-dark: #2968C8;
+    --ml-green: #00A650;
+    --ml-red: #F04E23;
+    --ml-orange: #FF7733;
+    --ml-bg: #EDEDED;
+    --ml-white: #FFFFFF;
+    --ml-text: #333333;
+    --ml-text2: #666666;
+    --ml-border: #E5E5E5;
+    --ml-card: #FFFFFF;
+    --shadow: 0 1px 6px rgba(0,0,0,0.12);
+    --shadow-hover: 0 4px 20px rgba(0,0,0,0.18);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Nunito', sans-serif;
+    background: var(--ml-bg);
+    color: var(--ml-text);
+    font-size: 15px;
+  }
+
+  a { text-decoration: none; color: inherit; }
+  img { max-width: 100%; display: block; }
+
+  /* ============ TOPBAR ============ */
+  .topbar {
+    background: var(--ml-yellow);
+    padding: 12px 0 0;
+    position: sticky; top: 0; z-index: 999;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  .topbar-inner {
+    max-width: 1200px; margin: 0 auto; padding: 0 16px;
+    display: flex; align-items: center; gap: 16px;
+    padding-bottom: 12px;
+  }
+  .logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px; color: #3483FA;
+    letter-spacing: 1px; white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .logo span { color: #333; }
+  .search-bar {
+    flex: 1;
+    display: flex;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 2px solid #3483FA;
+    background: #fff;
+  }
+  .search-bar input {
+    flex: 1; padding: 10px 16px;
+    border: none; outline: none;
+    font-size: 15px; font-family: 'Nunito', sans-serif;
+    color: var(--ml-text);
+  }
+  .search-btn {
+    background: #3483FA; padding: 10px 18px;
+    color: #fff; font-size: 18px; cursor: pointer;
+    border: none; display: flex; align-items: center;
+  }
+  .topbar-nav {
+    background: #FFF04A;
+    max-width: 1200px; margin: 0 auto;
+    padding: 8px 16px;
+    display: flex; gap: 24px; font-size: 13px; font-weight: 700;
+  }
+  .topbar-nav a { color: #333; transition: color 0.2s; }
+  .topbar-nav a:hover { color: #3483FA; }
+
+  /* ============ URGENCY BANNER ============ */
+  .urgency-banner {
+    background: linear-gradient(90deg, #F04E23, #FF7733, #F04E23);
+    background-size: 200% 100%;
+    animation: slide-gradient 3s linear infinite;
+    color: #fff;
+    text-align: center;
+    padding: 10px 16px;
+    font-size: 14px; font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  @keyframes slide-gradient {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 200% 50%; }
+  }
+  .urgency-banner span { color: var(--ml-yellow); }
+
+  /* ============ LAYOUT ============ */
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
+
+  /* ============ BREADCRUMB ============ */
+  .breadcrumb {
+    padding: 12px 0;
+    font-size: 13px; color: var(--ml-text2);
+    display: flex; gap: 6px; align-items: center;
+  }
+  .breadcrumb a { color: #3483FA; }
+  .breadcrumb span { color: #ccc; }
+
+  /* ============ HERO OFFER ============ */
+  .hero-offer {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    margin-bottom: 16px;
+  }
+  .hero-offer-top {
+    background: linear-gradient(135deg, #1A1A2E 0%, #16213E 50%, #0F3460 100%);
+    padding: 32px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-offer-top::before {
+    content: 'QUEIMA DE ESTOQUE';
+    position: absolute; top: 20px; right: -30px;
+    background: var(--ml-red);
+    color: #fff; font-weight: 900; font-size: 13px;
+    padding: 6px 50px;
+    transform: rotate(12deg);
+    letter-spacing: 2px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  }
+  .hero-img-wrap {
+    display: flex; justify-content: center; align-items: center;
+    position: relative;
+  }
+  .hero-img-wrap img {
+    width: 100%; max-width: 340px;
+    filter: drop-shadow(0 20px 40px rgba(0,0,0,0.5));
+    transition: transform 0.4s;
+    border-radius: 12px;
+    object-fit: cover;
+  }
+  .hero-img-wrap img:hover { transform: scale(1.04); }
+
+  .hero-info { color: #fff; }
+  .hero-brand {
+    font-size: 12px; font-weight: 700; color: var(--ml-yellow);
+    letter-spacing: 3px; text-transform: uppercase; margin-bottom: 10px;
+  }
+  .hero-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(32px, 4vw, 52px);
+    line-height: 1.05;
+    margin-bottom: 16px;
+    color: #fff;
+  }
+  .hero-title span { color: var(--ml-yellow); }
+  .hero-stars { color: #FFF159; font-size: 18px; margin-bottom: 8px; }
+  .hero-reviews { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 20px; }
+  .hero-de { font-size: 15px; color: rgba(255,255,255,0.5); text-decoration: line-through; }
+  .hero-price {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 56px; color: var(--ml-yellow);
+    line-height: 1; margin: 4px 0;
+    text-shadow: 0 2px 10px rgba(255,241,89,0.3);
+  }
+  .hero-price sup { font-size: 24px; vertical-align: top; margin-top: 10px; }
+  .hero-installment {
+    font-size: 14px; color: rgba(255,255,255,0.8);
+    margin-bottom: 8px;
+  }
+  .hero-installment strong { color: var(--ml-green); }
+  .hero-saving {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--ml-green); color: #fff;
+    padding: 5px 14px; border-radius: 50px;
+    font-size: 13px; font-weight: 800;
+    margin-bottom: 20px;
+  }
+  .hero-cta {
+    display: block; width: 100%;
+    background: var(--ml-yellow);
+    color: #000; font-weight: 900;
+    font-size: 17px; padding: 16px;
+    border-radius: 8px; text-align: center;
+    transition: all 0.2s; cursor: pointer;
+    border: none; font-family: 'Nunito', sans-serif;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+  }
+  .hero-cta:hover { background: #ffe800; transform: translateY(-2px); box-shadow: 0 6px 20px rgba(255,241,89,0.5); }
+  .hero-cta-2 {
+    display: block; width: 100%;
+    background: transparent;
+    color: #fff; font-weight: 700;
+    font-size: 15px; padding: 13px;
+    border-radius: 8px; text-align: center;
+    border: 2px solid rgba(255,255,255,0.3);
+    transition: all 0.2s; cursor: pointer;
+    font-family: 'Nunito', sans-serif;
+  }
+  .hero-cta-2:hover { border-color: var(--ml-yellow); color: var(--ml-yellow); }
+
+  .hero-offer-bottom {
+    padding: 16px 24px;
+    display: flex; flex-wrap: wrap; gap: 20px;
+    border-top: 1px solid var(--ml-border);
+  }
+  .hero-badge {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 13px; color: var(--ml-text2); font-weight: 600;
+  }
+  .hero-badge-icon { font-size: 20px; }
+
+  /* ============ SECTION TITLE ============ */
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px; color: var(--ml-text);
+    margin-bottom: 16px;
+    display: flex; align-items: center; gap: 12px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid var(--ml-yellow);
+  }
+  .section-title::before { content: ''; display: block; width: 6px; height: 28px; background: var(--ml-blue); border-radius: 3px; }
+
+  /* ============ PRODUCT GRID ============ */
+  .products { padding: 24px 0; }
+  .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+
+  .product-card {
+    background: var(--ml-card);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: all 0.3s;
+    position: relative;
+    cursor: pointer;
+  }
+  .product-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-4px); }
+
+  .product-badge {
+    position: absolute; top: 12px; left: 12px; z-index: 2;
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .badge-promo {
+    background: var(--ml-red); color: #fff;
+    font-size: 11px; font-weight: 800;
+    padding: 4px 10px; border-radius: 4px;
+    text-transform: uppercase; letter-spacing: 1px;
+  }
+  .badge-units {
+    background: var(--ml-orange); color: #fff;
+    font-size: 11px; font-weight: 800;
+    padding: 4px 10px; border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .badge-frete {
+    background: var(--ml-green); color: #fff;
+    font-size: 11px; font-weight: 800;
+    padding: 4px 10px; border-radius: 4px;
+  }
+
+  .wishlist-btn {
+    position: absolute; top: 12px; right: 12px; z-index: 2;
+    width: 36px; height: 36px; border-radius: 50%;
+    background: rgba(255,255,255,0.9);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px; cursor: pointer;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+    transition: all 0.2s;
+  }
+  .wishlist-btn:hover { background: #fff; transform: scale(1.1); }
+
+  .product-img-wrap {
+    width: 100%; height: 220px;
+    overflow: hidden; background: #f8f8f8;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .product-img-wrap img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+  }
+  .product-card:hover .product-img-wrap img { transform: scale(1.06); }
+
+  .product-info { padding: 16px; }
+  .product-name {
+    font-size: 14px; font-weight: 700; color: var(--ml-text);
+    margin-bottom: 4px; line-height: 1.4;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .product-stars { color: #F5A623; font-size: 13px; margin-bottom: 10px; }
+  .product-stars span { color: var(--ml-text2); font-size: 12px; }
+  .product-de {
+    font-size: 13px; color: var(--ml-text2);
+    text-decoration: line-through; margin-bottom: 2px;
+  }
+  .product-price {
+    font-size: 28px; font-weight: 900;
+    color: var(--ml-text); margin-bottom: 2px; line-height: 1;
+  }
+  .product-price-cents { font-size: 16px; vertical-align: super; font-size: 14px; }
+  .product-installment { font-size: 13px; color: var(--ml-text2); margin-bottom: 6px; }
+  .product-installment strong { color: var(--ml-green); }
+  .product-discount {
+    display: inline-block;
+    background: var(--ml-green); color: #fff;
+    font-size: 12px; font-weight: 800;
+    padding: 3px 10px; border-radius: 50px;
+    margin-bottom: 10px;
+  }
+  .product-frete {
+    font-size: 13px; color: var(--ml-green);
+    font-weight: 700; margin-bottom: 12px;
+    display: flex; align-items: center; gap: 4px;
+  }
+  .product-btn {
+    display: block; width: 100%;
+    background: var(--ml-blue);
+    color: #fff; font-weight: 800;
+    font-size: 14px; padding: 12px;
+    border-radius: 6px; text-align: center;
+    transition: all 0.2s; border: none;
+    cursor: pointer; font-family: 'Nunito', sans-serif;
+  }
+  .product-btn:hover { background: var(--ml-blue-dark); }
+
+  /* Stock bar */
+  .stock-bar-wrap { margin-bottom: 12px; }
+  .stock-bar-label { font-size: 12px; font-weight: 700; color: var(--ml-red); margin-bottom: 4px; }
+  .stock-bar-bg { height: 8px; background: #eee; border-radius: 4px; overflow: hidden; }
+  .stock-bar-fill { height: 100%; border-radius: 4px; background: linear-gradient(90deg, var(--ml-green), var(--ml-red)); }
+
+  /* ============ URGENCY SECTION ============ */
+  .urgency-section {
+    background: linear-gradient(135deg, #1A1A2E, #0F3460);
+    border-radius: 8px;
+    padding: 32px;
+    margin: 24px 0;
+    text-align: center;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+  }
+  .urgency-section::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 60% 60% at 50% 0%, rgba(255,241,89,0.08), transparent);
+    pointer-events: none;
+  }
+  .urgency-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 36px; color: var(--ml-yellow);
+    margin-bottom: 8px;
+  }
+  .urgency-sub { color: rgba(255,255,255,0.7); font-size: 15px; margin-bottom: 28px; }
+  .countdown { display: flex; justify-content: center; gap: 16px; }
+  .cd-box {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 10px; padding: 14px 20px;
+    min-width: 80px;
+  }
+  .cd-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 44px; color: var(--ml-yellow);
+    display: block; line-height: 1;
+  }
+  .cd-label { font-size: 11px; color: rgba(255,255,255,0.5); letter-spacing: 2px; text-transform: uppercase; }
+  .cd-sep { font-family: 'Bebas Neue', sans-serif; font-size: 44px; color: var(--ml-yellow); display: flex; align-items: center; }
+
+  /* ============ FEATURES ============ */
+  .features-section {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    padding: 32px;
+    margin-bottom: 24px;
+  }
+  .features-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .feature-item { text-align: center; }
+  .feature-icon { font-size: 40px; margin-bottom: 10px; }
+  .feature-title { font-size: 14px; font-weight: 800; margin-bottom: 6px; }
+  .feature-desc { font-size: 13px; color: var(--ml-text2); line-height: 1.5; }
+
+  /* ============ REVIEWS ============ */
+  .reviews-section {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    padding: 32px;
+    margin-bottom: 24px;
+  }
+  .reviews-header {
+    display: grid; grid-template-columns: auto 1fr;
+    gap: 40px; align-items: start; margin-bottom: 28px;
+  }
+  .reviews-score-big {
+    text-align: center;
+    background: #f8f8f8;
+    border-radius: 12px; padding: 24px 32px;
+    min-width: 160px;
+  }
+  .score-num { font-family: 'Bebas Neue', sans-serif; font-size: 72px; color: var(--ml-text); line-height: 1; }
+  .score-stars { color: #F5A623; font-size: 22px; margin: 4px 0; }
+  .score-count { font-size: 13px; color: var(--ml-text2); }
+  .score-bars { flex: 1; }
+  .score-bar-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .score-bar-label { font-size: 13px; color: var(--ml-blue); min-width: 40px; font-weight: 700; }
+  .score-bar-bg { flex: 1; height: 10px; background: #eee; border-radius: 5px; overflow: hidden; }
+  .score-bar-fill { height: 100%; background: #F5A623; border-radius: 5px; }
+  .score-bar-count { font-size: 13px; color: var(--ml-text2); min-width: 30px; text-align: right; }
+
+  .reviews-list { display: flex; flex-direction: column; gap: 20px; }
+  .review-item {
+    border-bottom: 1px solid var(--ml-border); padding-bottom: 20px;
+  }
+  .review-item:last-child { border-bottom: none; padding-bottom: 0; }
+  .review-stars { color: #F5A623; font-size: 15px; margin-bottom: 6px; }
+  .review-title { font-weight: 800; font-size: 15px; margin-bottom: 6px; }
+  .review-text { font-size: 14px; color: var(--ml-text2); line-height: 1.6; margin-bottom: 8px; }
+  .review-author { font-size: 13px; color: #aaa; }
+
+  /* ============ FAQ ============ */
+  .faq-section {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    padding: 32px;
+    margin-bottom: 24px;
+  }
+  .faq-item { border-bottom: 1px solid var(--ml-border); }
+  .faq-item:last-child { border-bottom: none; }
+  .faq-q {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 16px 0; cursor: pointer;
+    font-size: 15px; font-weight: 700;
+    transition: color 0.2s; gap: 16px;
+  }
+  .faq-q:hover { color: var(--ml-blue); }
+  .faq-icon { font-size: 20px; color: var(--ml-blue); flex-shrink: 0; transition: transform 0.3s; }
+  .faq-item.open .faq-icon { transform: rotate(45deg); }
+  .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.3s; font-size: 14px; color: var(--ml-text2); line-height: 1.7; }
+  .faq-item.open .faq-a { max-height: 200px; padding-bottom: 16px; }
+
+  /* ============ TRUST BAR ============ */
+  .trust-bar {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    padding: 24px 32px;
+    margin-bottom: 24px;
+    display: flex; flex-wrap: wrap; justify-content: space-around; gap: 20px;
+  }
+  .trust-item { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; color: var(--ml-text); }
+  .trust-icon { font-size: 28px; }
+
+  /* ============ FOOTER ============ */
+  footer {
+    background: #333;
+    color: #ccc; padding: 40px 0 20px;
+    font-size: 13px;
+  }
+  .footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-bottom: 32px; }
+  .footer-col h4 { color: #fff; font-size: 14px; font-weight: 800; margin-bottom: 14px; }
+  .footer-col ul { list-style: none; }
+  .footer-col ul li { margin-bottom: 8px; }
+  .footer-col ul li a { color: #aaa; transition: color 0.2s; }
+  .footer-col ul li a:hover { color: var(--ml-yellow); }
+  .footer-bottom { border-top: 1px solid #444; padding-top: 20px; text-align: center; color: #888; }
+
+  /* ============ REVEAL ANIMATIONS ============ */
+  .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width: 900px) {
+    .product-grid { grid-template-columns: repeat(2, 1fr); }
+    .features-grid { grid-template-columns: repeat(2, 1fr); }
+    .reviews-header { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: repeat(2, 1fr); }
+    .hero-offer-top { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    .product-grid { grid-template-columns: 1fr; }
+    .topbar-inner { flex-wrap: wrap; }
+    .logo { font-size: 22px; }
+    .features-grid { grid-template-columns: repeat(2, 1fr); }
+    .countdown { gap: 8px; }
+    .cd-box { min-width: 60px; padding: 10px 12px; }
+    .cd-num { font-size: 32px; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .trust-bar { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="logo">Mercado<span>Livre</span></div>
+    <div class="search-bar">
+      <input type="text" placeholder="Buscar capacetes, acessórios e mais..." value="Capacete LS2">
+      <button class="search-btn">🔍</button>
+    </div>
+  </div>
+  <div class="topbar-nav">
+    <a href="#">🏠 Início</a>
+    <a href="#">🏍️ Capacetes</a>
+    <a href="#">🧤 Luvas</a>
+    <a href="#">🥾 Botas</a>
+    <a href="#">👕 Roupas</a>
+    <a href="#">🔧 Acessórios</a>
+    <a href="#">⭐ Ofertas do Dia</a>
+  </div>
+</div>
+
+<!-- URGENCY BANNER -->
+<div class="urgency-banner">
+  🔥 QUEIMA DE ESTOQUE — <span>ÚLTIMAS UNIDADES!</span> Frete Grátis + Parcelamento sem Juros 🔥
+</div>
+
+<div class="container">
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <a href="#">Início</a><span>›</span>
+    <a href="#">Capacetes</a><span>›</span>
+    <a href="#">LS2</a><span>›</span>
+    <span style="color:#333;">Queima de Estoque</span>
+  </div>
+
+  <!-- HERO OFFER -->
+  <div class="hero-offer reveal">
+    <div class="hero-offer-top">
+      <div class="hero-img-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80"
+          alt="Capacete LS2 Premium"
+          onerror="this.src='https://via.placeholder.com/400x300/1A1A2E/00A650?text=LS2+Capacete'"
+        >
+      </div>
+      <div class="hero-info">
+        <div class="hero-brand">🏆 LS2 — Oficial Homologado INMETRO</div>
+        <h1 class="hero-title">Capacete LS2 <span>Strobe II</span><br>Full Face Articulado</h1>
+        <div class="hero-stars">★★★★★</div>
+        <div class="hero-reviews">4.9/5 — 2.847 avaliações | + 5.000 vendidos</div>
+        <div class="hero-de">De: R$ 785,63</div>
+        <div class="hero-price"><sup>R$</sup>269,99</div>
+        <div class="hero-installment">em até <strong>12x de R$ 22,50 sem juros</strong> no cartão</div>
+        <div class="hero-saving">✅ Você economiza R$ 515,64 (65% OFF)</div>
+        <a href="#produtos" class="hero-cta">🛒 COMPRAR AGORA — R$ 269,99</a>
+        <a href="#produtos" class="hero-cta-2">Ver todas as ofertas ↓</a>
+      </div>
+    </div>
+    <div class="hero-offer-bottom">
+      <div class="hero-badge"><span class="hero-badge-icon">🚚</span> Frete Grátis para todo o Brasil</div>
+      <div class="hero-badge"><span class="hero-badge-icon">🔒</span> Compra 100% Segura</div>
+      <div class="hero-badge"><span class="hero-badge-icon">↩️</span> Devolução em 30 dias</div>
+      <div class="hero-badge"><span class="hero-badge-icon">✅</span> Homologado INMETRO</div>
+      <div class="hero-badge"><span class="hero-badge-icon">⚡</span> Entrega em 24h (capitais)</div>
+    </div>
+  </div>
+
+  <!-- URGENCY COUNTDOWN -->
+  <div class="urgency-section reveal">
+    <div class="urgency-title">⏰ Oferta por tempo limitado!</div>
+    <div class="urgency-sub">Essa promoção encerra em breve — garanta o seu antes que acabe</div>
+    <div class="countdown">
+      <div class="cd-box"><span class="cd-num" id="cd-h">23</span><span class="cd-label">Horas</span></div>
+      <div class="cd-sep">:</div>
+      <div class="cd-box"><span class="cd-num" id="cd-m">59</span><span class="cd-label">Min</span></div>
+      <div class="cd-sep">:</div>
+      <div class="cd-box"><span class="cd-num" id="cd-s">59</span><span class="cd-label">Seg</span></div>
+    </div>
+  </div>
+
+  <!-- PRODUCTS -->
+  <div class="products" id="produtos">
+    <div class="section-title">🔥 Queima de Estoque — Capacetes LS2</div>
+
+    <div class="product-grid">
+
+      <!-- PRODUTO 1 -->
+      <div class="product-card reveal">
+        <div class="product-badge">
+          <span class="badge-promo">-66% OFF</span>
+          <span class="badge-units">⚡ Últimas unidades</span>
+          <span class="badge-frete">🚚 Frete Grátis</span>
+        </div>
+        <div class="wishlist-btn" onclick="this.textContent=this.textContent=='🤍'?'❤️':'🤍'">🤍</div>
+        <div class="product-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=500&q=80"
+            alt="Capacete LS2 FF800 Storm"
+            onerror="this.src='https://via.placeholder.com/400x300/111/00A650?text=LS2+FF800'"
+          >
+        </div>
+        <div class="product-info">
+          <div class="product-name">Capacete LS2 FF800 Storm II Solid — Full Face Esportivo Homologado INMETRO</div>
+          <div class="product-stars">★★★★★ <span>(1.284 avaliações)</span></div>
+          <div class="product-de">De: R$ 587,00</div>
+          <div class="product-price">R$ 199<span class="product-price-cents">,99</span></div>
+          <div class="product-installment">em <strong>12x de R$ 16,67 sem juros</strong></div>
+          <div class="product-discount">💚 Você economiza R$ 387,01 (66% OFF)</div>
+          <div class="stock-bar-wrap">
+            <div class="stock-bar-label">⚠️ Restam apenas 7 unidades!</div>
+            <div class="stock-bar-bg"><div class="stock-bar-fill" style="width:14%"></div></div>
+          </div>
+          <div class="product-frete">🚚 Frete grátis — Chegará amanhã</div>
+          <button class="product-btn" onclick="alert('Produto adicionado ao carrinho!')">Comprar agora</button>
+        </div>
+      </div>
+
+      <!-- PRODUTO 2 -->
+      <div class="product-card reveal reveal-delay-1">
+        <div class="product-badge">
+          <span class="badge-promo">-65% OFF</span>
+          <span class="badge-units">⚡ Últimas unidades</span>
+          <span class="badge-frete">🚚 Frete Grátis</span>
+        </div>
+        <div class="wishlist-btn" onclick="this.textContent=this.textContent=='🤍'?'❤️':'🤍'">🤍</div>
+        <div class="product-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&q=80"
+            alt="Capacete LS2 Strobe II"
+            onerror="this.src='https://via.placeholder.com/400x300/222/3483FA?text=LS2+Strobe'"
+          >
+        </div>
+        <div class="product-info">
+          <div class="product-name">Capacete LS2 FF900 Strobe II Articulado Escamoteável — Viseira Solar Interna</div>
+          <div class="product-stars">★★★★★ <span>(2.847 avaliações)</span></div>
+          <div class="product-de">De: R$ 785,63</div>
+          <div class="product-price">R$ 269<span class="product-price-cents">,99</span></div>
+          <div class="product-installment">em <strong>12x de R$ 22,50 sem juros</strong></div>
+          <div class="product-discount">💚 Você economiza R$ 515,64 (65% OFF)</div>
+          <div class="stock-bar-wrap">
+            <div class="stock-bar-label">⚠️ Restam apenas 5 unidades!</div>
+            <div class="stock-bar-bg"><div class="stock-bar-fill" style="width:10%"></div></div>
+          </div>
+          <div class="product-frete">🚚 Frete grátis — Chegará amanhã</div>
+          <button class="product-btn" onclick="alert('Produto adicionado ao carrinho!')">Comprar agora</button>
+        </div>
+      </div>
+
+      <!-- PRODUTO 3 -->
+      <div class="product-card reveal reveal-delay-2">
+        <div class="product-badge">
+          <span class="badge-promo">-61% OFF</span>
+          <span class="badge-units">⚡ Últimas unidades</span>
+          <span class="badge-frete">🚚 Frete Grátis</span>
+        </div>
+        <div class="wishlist-btn" onclick="this.textContent=this.textContent=='🤍'?'❤️':'🤍'">🤍</div>
+        <div class="product-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1591378603223-e15b45a81640?w=500&q=80"
+            alt="Capacete LS2 Rookie"
+            onerror="this.src='https://via.placeholder.com/400x300/333/F04E23?text=LS2+Rookie'"
+          >
+        </div>
+        <div class="product-info">
+          <div class="product-name">Capacete LS2 MX437 Fast Evo Off Road — Motocross Trilha MX Homologado</div>
+          <div class="product-stars">★★★★☆ <span>(763 avaliações)</span></div>
+          <div class="product-de">De: R$ 359,99</div>
+          <div class="product-price">R$ 139<span class="product-price-cents">,99</span></div>
+          <div class="product-installment">em <strong>12x de R$ 11,67 sem juros</strong></div>
+          <div class="product-discount">💚 Você economiza R$ 220,00 (61% OFF)</div>
+          <div class="stock-bar-wrap">
+            <div class="stock-bar-label">⚠️ Restam apenas 9 unidades!</div>
+            <div class="stock-bar-bg"><div class="stock-bar-fill" style="width:18%"></div></div>
+          </div>
+          <div class="product-frete">🚚 Frete grátis — Chegará amanhã</div>
+          <button class="product-btn" onclick="alert('Produto adicionado ao carrinho!')">Comprar agora</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="features-section reveal">
+    <div class="section-title">Por que escolher LS2?</div>
+    <div class="features-grid">
+      <div class="feature-item">
+        <div class="feature-icon">🏆</div>
+        <div class="feature-title">Marca Global #1</div>
+        <div class="feature-desc">Mais de 10 milhões de capacetes vendidos em 100 países. A LS2 é sinônimo de qualidade e confiança.</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">✅</div>
+        <div class="feature-title">INMETRO Certificado</div>
+        <div class="feature-desc">Todos os capacetes LS2 são homologados pelo INMETRO e atendem às normas ABNT NBR 7471.</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🛡️</div>
+        <div class="feature-title">Máxima Proteção</div>
+        <div class="feature-desc">Calota em fibra de vidro + EPS de dupla densidade. Proteção real para situações reais.</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">💨</div>
+        <div class="feature-title">Ventilação Premium</div>
+        <div class="feature-desc">Sistema de ventilação aerodinâmica que mantém a cabeça fresca mesmo em longos percursos.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar reveal">
+    <div class="trust-item"><span class="trust-icon">🔒</span> Compra 100% Segura</div>
+    <div class="trust-item"><span class="trust-icon">🚚</span> Frete Grátis Brasil</div>
+    <div class="trust-item"><span class="trust-icon">↩️</span> Devolução 30 dias</div>
+    <div class="trust-item"><span class="trust-icon">💳</span> 12x sem juros</div>
+    <div class="trust-item"><span class="trust-icon">📦</span> Estoque próprio</div>
+    <div class="trust-item"><span class="trust-icon">🏅</span> Garantia de 1 ano</div>
+  </div>
+
+  <!-- REVIEWS -->
+  <div class="reviews-section reveal">
+    <div class="section-title">⭐ Avaliações dos Clientes</div>
+    <div class="reviews-header">
+      <div class="reviews-score-big">
+        <div class="score-num">4.9</div>
+        <div class="score-stars">★★★★★</div>
+        <div class="score-count">4.894 avaliações</div>
+      </div>
+      <div class="score-bars">
+        <div class="score-bar-row"><span class="score-bar-label">5 ★</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:88%"></div></div><span class="score-bar-count">4.307</span></div>
+        <div class="score-bar-row"><span class="score-bar-label">4 ★</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:8%"></div></div><span class="score-bar-count">391</span></div>
+        <div class="score-bar-row"><span class="score-bar-label">3 ★</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:2%"></div></div><span class="score-bar-count">98</span></div>
+        <div class="score-bar-row"><span class="score-bar-label">2 ★</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:1%"></div></div><span class="score-bar-count">49</span></div>
+        <div class="score-bar-row"><span class="score-bar-label">1 ★</span><div class="score-bar-bg"><div class="score-bar-fill" style="width:1%"></div></div><span class="score-bar-count">49</span></div>
+      </div>
+    </div>
+    <div class="reviews-list">
+      <div class="review-item">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-title">Melhor capacete que já tive — vale cada centavo!</div>
+        <div class="review-text">Comprei o Strobe II e fiquei impressionado com o acabamento. O mecanismo de abertura é super suave, a viseira solar interna funciona perfeitamente e o acabamento interno é excelente. Uso diariamente no trabalho e me sinto muito mais seguro. Recomendo sem hesitar.</div>
+        <div class="review-author">📍 Carlos M., São Paulo — Motoboy há 8 anos — Compra verificada ✅</div>
+      </div>
+      <div class="review-item">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-title">Chegou antes do prazo, embalagem impecável!</div>
+        <div class="review-text">Pedi na quinta e chegou na sexta, absurdo! O capacete é lindo, muito mais bonito do que nas fotos. O forro interno é macio e respirável. Comprei o FF800 e estou adorando — parece muito mais caro do que o preço que paguei. Vendedor nota 10!</div>
+        <div class="review-author">📍 Fernanda R., Belo Horizonte — Usuária iniciante — Compra verificada ✅</div>
+      </div>
+      <div class="review-item">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-title">LS2 é referência e esse preço é surreal</div>
+        <div class="review-text">Tenho capacetes de várias marcas. O LS2 é disparado o melhor custo-benefício. Por esse preço de queima, é praticamente dar de presente. O aerofólio traseiro é bem feito, reduz bastante o ruído em alta velocidade. Comprei para mim e já estou pedindo um para minha esposa.</div>
+        <div class="review-author">📍 Roberto A., Curitiba — Motociclista há 15 anos — Compra verificada ✅</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq-section reveal">
+    <div class="section-title">❓ Perguntas Frequentes</div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Os capacetes são originais e homologados pelo INMETRO? <span class="faq-icon">+</span></div>
+      <div class="faq-a">Sim! Todos os nossos capacetes LS2 são 100% originais, importados diretamente do fabricante e homologados pelo INMETRO conforme norma ABNT NBR 7471. Cada capacete acompanha certificado e lacre de autenticidade.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Como escolher o tamanho correto? <span class="faq-icon">+</span></div>
+      <div class="faq-a">Meça a circunferência da cabeça com uma fita métrica na parte mais larga (sobre a testa). PP: 52-54cm | P: 54-56cm | M: 56-58cm | G: 58-60cm | GG: 60-62cm. Em caso de dúvida, prefira o tamanho maior — o forro se acomoda ao uso.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Qual o prazo de entrega? <span class="faq-icon">+</span></div>
+      <div class="faq-a">Capitais e regiões metropolitanas: 1-2 dias úteis. Interior e demais estados: 3-7 dias úteis. O rastreamento é enviado por e-mail e SMS imediatamente após o despacho, que ocorre em até 24h após a confirmação do pagamento.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Posso parcelar sem juros? <span class="faq-icon">+</span></div>
+      <div class="faq-a">Sim! Aceitamos parcelamento em até 12x sem juros nos cartões Visa, Mastercard, Elo e American Express. Também aceitamos PIX (5% de desconto adicional!), boleto bancário e transferência.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">E se eu não gostar ou o produto chegar com defeito? <span class="faq-icon">+</span></div>
+      <div class="faq-a">Oferecemos 30 dias de devolução garantida sem questionamentos. Se houver qualquer defeito de fabricação, substituímos ou devolvemos 100% do valor pago, incluindo o frete de devolução por nossa conta.</div>
+    </div>
+  </div>
+
+</div><!-- end container -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>🛒 Mercado Livre</h4>
+        <p style="color:#aaa;font-size:13px;line-height:1.6;">O maior marketplace da América Latina. Compre com segurança, frete grátis e parcelamento sem juros em milhares de produtos.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Institucional</h4>
+        <ul>
+          <li><a href="#">Sobre nós</a></li>
+          <li><a href="#">Política de privacidade</a></li>
+          <li><a href="#">Termos de uso</a></li>
+          <li><a href="#">Trabalhe conosco</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Atendimento</h4>
+        <ul>
+          <li><a href="#">Central de ajuda</a></li>
+          <li><a href="#">Rastrear pedido</a></li>
+          <li><a href="#">Trocas e devoluções</a></li>
+          <li><a href="#">Fale conosco</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Pagamentos</h4>
+        <p style="color:#aaa;font-size:13px;">💳 Visa · Mastercard · Elo · Amex<br>📱 PIX (5% OFF)<br>🏦 Boleto bancário<br>🔒 Ambiente 100% seguro</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 Mercado Livre — CNPJ 00.000.000/0001-00 — Todos os direitos reservados<br>
+      <small>Imagens meramente ilustrativas. Oferta válida enquanto durarem os estoques.</small>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // COUNTDOWN
+  function startCountdown() {
+    const key = 'ls2_cd';
+    let end = localStorage.getItem(key);
+    if (!end || Date.now() > parseInt(end)) {
+      end = Date.now() + 24 * 60 * 60 * 1000;
+      localStorage.setItem(key, end);
+    }
+    function update() {
+      const diff = parseInt(end) - Date.now();
+      if (diff <= 0) { localStorage.removeItem(key); startCountdown(); return; }
+      const h = Math.floor(diff / 3600000);
+      const m = Math.floor((diff % 3600000) / 60000);
+      const s = Math.floor((diff % 60000) / 1000);
+      document.getElementById('cd-h').textContent = String(h).padStart(2,'0');
+      document.getElementById('cd-m').textContent = String(m).padStart(2,'0');
+      document.getElementById('cd-s').textContent = String(s).padStart(2,'0');
+    }
+    update(); setInterval(update, 1000);
+  }
+  startCountdown();
+
+  // FAQ
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  // REVEAL
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // SMOOTH SCROLL
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const t = document.querySelector(a.getAttribute('href'));
+      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+    });
+  });
+</script>
+</body>
+</html>
